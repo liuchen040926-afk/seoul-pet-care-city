@@ -1,0 +1,227 @@
+[
+  {
+    "district_code": "11110",
+    "district_name_ko": "종로구",
+    "hospitals_per_1000_dogs": 1.1217049915872126,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11140",
+    "district_name_ko": "중구",
+    "hospitals_per_1000_dogs": 2.2668026748271566,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11170",
+    "district_name_ko": "용산구",
+    "hospitals_per_1000_dogs": 1.4896239983562771,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11200",
+    "district_name_ko": "성동구",
+    "hospitals_per_1000_dogs": 1.4744602422327542,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11215",
+    "district_name_ko": "광진구",
+    "hospitals_per_1000_dogs": 1.4276154360919027,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11230",
+    "district_name_ko": "동대문구",
+    "hospitals_per_1000_dogs": 1.3710935653160607,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11260",
+    "district_name_ko": "중랑구",
+    "hospitals_per_1000_dogs": 1.1445139630703494,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11290",
+    "district_name_ko": "성북구",
+    "hospitals_per_1000_dogs": 1.2573499500758107,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11305",
+    "district_name_ko": "강북구",
+    "hospitals_per_1000_dogs": 1.2353304508956147,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11320",
+    "district_name_ko": "도봉구",
+    "hospitals_per_1000_dogs": 1.2041207688534095,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11350",
+    "district_name_ko": "노원구",
+    "hospitals_per_1000_dogs": 1.4394608564792097,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11380",
+    "district_name_ko": "은평구",
+    "hospitals_per_1000_dogs": 1.3869188337273444,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11410",
+    "district_name_ko": "서대문구",
+    "hospitals_per_1000_dogs": 1.304107940011035,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11440",
+    "district_name_ko": "마포구",
+    "hospitals_per_1000_dogs": 1.7575378847055148,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11470",
+    "district_name_ko": "양천구",
+    "hospitals_per_1000_dogs": 1.787709497206704,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11500",
+    "district_name_ko": "강서구",
+    "hospitals_per_1000_dogs": 1.3492063492063493,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11530",
+    "district_name_ko": "구로구",
+    "hospitals_per_1000_dogs": 1.365684890972823,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11545",
+    "district_name_ko": "금천구",
+    "hospitals_per_1000_dogs": 1.0940919037199124,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11560",
+    "district_name_ko": "영등포구",
+    "hospitals_per_1000_dogs": 1.6861036953772657,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11590",
+    "district_name_ko": "동작구",
+    "hospitals_per_1000_dogs": 0.9481818612809937,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11620",
+    "district_name_ko": "관악구",
+    "hospitals_per_1000_dogs": 0.9623977452395683,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11650",
+    "district_name_ko": "서초구",
+    "hospitals_per_1000_dogs": 1.9430535834392049,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11680",
+    "district_name_ko": "강남구",
+    "hospitals_per_1000_dogs": 2.1361077603538403,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11710",
+    "district_name_ko": "송파구",
+    "hospitals_per_1000_dogs": 2.078673858702802,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  },
+  {
+    "district_code": "11740",
+    "district_name_ko": "강동구",
+    "hospitals_per_1000_dogs": 1.850171053550234,
+    "dog_reference_date": "2024-03",
+    "hospital_reference_date": "2024-03",
+    "dog_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=5",
+    "hospital_data_source": "https://func.seoul.go.kr/digitalSeoul/digitalSeoulFileDown.do?guid=3E58739C8B1303B2E063C0A8A0686CDD#page=9"
+  }
+]
