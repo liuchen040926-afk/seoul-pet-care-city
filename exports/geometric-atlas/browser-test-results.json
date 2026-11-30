@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "Three complete distinct combined layouts, 25 groups, 75 data encodings, 25 true map districts, four modes.",
+    "All four modes: exact linear geometric measures and weighted city ratio, 150 summary/rank values, ascending/descending/default sort, active-only comparison and CSV/JSON/SVG/PNG exports.",
+    "Search, touch/click selection, keyboard selection, hover, table filter, Escape/focus, zoom, source links, correlation and A2/16:9 poster downloads.",
+    "All four modes at five required viewports: no document overflow, 25 district labels without overlap, large desktop chart and scrollable mobile canvas.",
+    "No browser exceptions. Original processed CSV, JSON and GeoJSON SHA256 unchanged."
+  ]
+}
