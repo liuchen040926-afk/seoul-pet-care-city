@@ -1,0 +1,10 @@
+import fs from'node:fs';import path from'node:path';import{build}from'esbuild';
+const root=process.cwd();fs.mkdirSync('exports',{recursive:true});
+await build({entryPoints:['src/main.jsx'],bundle:true,format:'iife',platform:'browser',minify:true,define:{'import.meta.env.BASE_URL':JSON.stringify('./'),'process.env.NODE_ENV':JSON.stringify('production')},loader:{'.geojson':'text','.css':'empty'},outfile:'exports/.standalone-app.js'});
+let css=fs.readFileSync('src/exhibition/exhibition.css','utf8');
+css=css.replace(/url\((['"]?)(\/fonts\/[^)'"\s]+)\1\)/g,(_,quote,url)=>`url(data:font/ttf;base64,${fs.readFileSync(path.join(root,'public',url.slice(1))).toString('base64')})`);
+const fontCss=css.split('\n').filter(s=>s.startsWith('@font-face')).join('\n');
+const embedded={};for(const [file,type]of[['data/raw/report-2024/seoul-pet-smartlife-20240529.pdf','application/pdf'],['data/validation_report.md','text/markdown;charset=utf-8'],['data/processed/seoul_districts.geojson','application/geo+json'],['data/processed/seoul_pet_care.csv','text/csv;charset=utf-8'],['data/processed/seoul_pet_care.json','application/json']])embedded[file]={type,content:fs.readFileSync(file).toString('base64')};
+const script=fs.readFileSync('exports/.standalone-app.js','utf8').replace(/<\/script/gi,'<\\/script');
+const html=`<!doctype html><html lang="ko" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="google" content="notranslate"><title>SEOUL PET CARE CITY — Design Study</title><style>${css}</style></head><body><div id="root"></div><script>window.__SEOUL_EMBEDDED_ASSETS__=${JSON.stringify(embedded)};window.__SEOUL_FONT_CSS__=${JSON.stringify(fontCss)};</script><script>${script}</script></body></html>`;
+fs.writeFileSync('exports/SEOUL_PET_CARE_CITY_REDESIGN.html',html);fs.unlinkSync('exports/.standalone-app.js');console.log(`Offline HTML: ${Buffer.byteLength(html)} bytes; source PDF, processed data and fonts embedded.`);

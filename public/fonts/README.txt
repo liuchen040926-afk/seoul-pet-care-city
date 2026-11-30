@@ -1,0 +1,1 @@
+Seoul Exhibit Sans and Serif are character subsets derived from the existing Noto Sans KR and Cormorant Garamond assets. The internal family names of the subsets were renamed. Original copyright and SIL Open Font License notices remain in NotoSansKR-OFL.txt and Cormorant-OFL.txt. All glyphs needed by the Korean interface and district data are included.
