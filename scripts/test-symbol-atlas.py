@@ -1,8 +1,8 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json,math,hashlib,os
-R=Path(__file__).resolve().parents[1];OUT=R/'exports/nocturne-atlas';OUT.mkdir(exist_ok=True)
-rows=json.loads((R/'data/processed/seoul_pet_care.json').read_text());keys=['registered_dogs','veterinary_hospitals','hospitals_per_1000_dogs'];base=os.getenv('TEST_URL','http://127.0.0.1:5179/');checks=[]
+R=Path(__file__).resolve().parents[1];OUT=R/'exports/light-atlas';OUT.mkdir(exist_ok=True)
+rows=json.loads((R/'data/processed/seoul_pet_care.json').read_text());keys=['registered_dogs','veterinary_hospitals','hospitals_per_1000_dogs'];base=os.getenv('TEST_URL','http://127.0.0.1:5180/');checks=[]
 city=sum(r[keys[1]] for r in rows)/sum(r[keys[0]] for r in rows)*1000
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);ctx=b.new_context(viewport={'width':1920,'height':1080},accept_downloads=True);page=ctx.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.emulate_media(reduced_motion='reduce')
@@ -22,12 +22,14 @@ with sync_playwright() as p:
    k=mark.get_attribute('data-mark');row=next(r for r in rows if r['district_code']==mark.get_attribute('data-district'));v=row[k];assert abs(float(mark.get_attribute('data-value'))-v)<1e-12
    measure=float(mark.get_attribute('data-measure'));offset=float(mark.get_attribute('data-offset'));scale=float(mark.get_attribute('data-scale'))
    assert abs(measure-(offset+scale*v))<1e-10
-   if k==keys[0]:
-    radius=float(mark.get_attribute('r'));expected=(34 if mode=='combined' else 42)**2*v/40000
-    assert abs(radius*radius-expected)<1e-8
-    assert abs(float(mark.get_attribute('data-radius'))-radius)<1e-10
+   if mode=='combined' and k in keys[:2]:
+    base=340 if k==keys[0] else 283;span=70 if k==keys[0] else 40;domain=40000 if k==keys[0] else 100
+    assert abs(float(mark.get_attribute('data-outer-radius'))-base-span*v/domain)<1e-9
+    assert abs(measure-span*v/domain)<1e-9
+   elif k==keys[0]:
+    radius=float(mark.get_attribute('r'));assert abs(radius*radius-42**2*v/40000)<1e-8
    elif k==keys[1]:
-    assert abs(float(mark.get_attribute('height'))-(88 if mode=='combined' else 190)*v/100)<1e-9
+    assert abs(float(mark.get_attribute('height'))-190*v/100)<1e-9
     assert float(mark.get_attribute('rx'))<=float(mark.get_attribute('height'))/2
    else:assert abs(float(mark.get_attribute('cy'))+measure)<1e-9
   assert page.locator('[data-symbol]').count()==0
@@ -64,7 +66,7 @@ with sync_playwright() as p:
   page.get_by_label('그래프 정렬',exact=True).select_option('default');
   if page.locator('.notice').count():page.locator('.notice').click()
   page.mouse.move(1918,1078);page.screenshot(path=str(OUT/f'final-{mode}.png'))
- checks.append('All four modes: circle enclosed area proportional to dogs, exact capsule total length proportional to hospitals, independent radial ratio position and exact weighted reference, 150 summary/rank values, ascending/descending/default sort, active-only comparison and CSV/JSON/SVG/PNG exports.')
+ checks.append('All four modes: combined independent radial bar lengths and ratio positions; independent-mode circle areas, capsule lengths, ratio positions and exact weighted reference, 150 summary/rank values, ascending/descending/default sort, active-only comparison and CSV/JSON/SVG/PNG exports.')
  page.get_by_role('button',name='초기화',exact=True).click();assert page.locator('.exhibition').get_attribute('data-mode')=='combined'
  page.get_by_role('button',name='지역 찾기',exact=True).click();page.get_by_label('자치구 검색',exact=True).fill('마포');assert page.locator('.search-results button').count()==1;page.locator('.search-results button').click();assert page.get_by_label('선택 지역',exact=True).input_value()=='11440'
  page.locator('.map-district[data-district="11680"]').focus();page.keyboard.press('Enter');assert page.get_by_label('선택 지역',exact=True).input_value()=='11680'

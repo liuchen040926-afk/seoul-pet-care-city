@@ -1,26 +1,20 @@
-# SEOUL PET CARE CITY — Nocturne Atlas 7.0
+# SEOUL PET CARE CITY — Light Atlas 8.0
 
-韩语信息设计网站。深炭灰背景、紫色面积比例空心圆、青蓝色长度比例胶囊、黄绿色比率位置节点。默认综合数据，另有三个独立指标模式。保留真实25区统计、地图、搜索、排序、比较、缩放、数据与海报下载。
+按用户截图恢复暖白、英文衬线标题、紫蓝青配色，保留最新四模式与全部功能。旧版截图对应Git提交9bca8f5；本次是视觉恢复，不改变真实数据和统计尺度。
 
-本地运行（Node.js 24）：
+Node.js24下运行：
 
 ```bash
 npm install
 npm run dev
 ```
 
-打开终端显示的网址（通常http://localhost:5173/）。无需API密钥、数据库或登录。
+打开终端中的本地地址。构建`npm run build`，发布目录dist，无需API密钥、数据库或登录。离线完整文件：exports/SEOUL_PET_CARE_CITY_REDESIGN.html。
 
-- 构建：`npm run build`，发布文件在dist。
-- 检查：`npm test`、`npm run test:ui`、`npm run test:pages`。
-- 浏览器：`python scripts/test-symbol-atlas.py`，脚本沿用旧名但检查新面积/长度/位置系统，默认5179，可设置TEST_URL。
-- 侧栏物理布局及三原型尺度：`python scripts/test-rail-layout.py`。
-- 离线单文件：`npm run build:standalone`，然后打开exports/SEOUL_PET_CARE_CITY_REDESIGN.html。包括地图、数据、字体和官方PDF。
+四模式为综合、登记犬、动物医院、每千犬医院。综合图按截图恢复双层径向柱形＋青色比率折线；两柱层独立刻度，线表示地区差异。三个独立模式保留准确面积比例圆、长度比例胶囊和比率位置节点。三构图参数：?concept=atlas（默认）、?concept=spiral、?concept=folio。
 
-三套可运行综合方案：`?concept=atlas`（最终）、`?concept=spiral`、`?concept=folio`。四模式仍支持mode参数，值为combined、registered_dogs、veterinary_hospitals、hospitals_per_1000_dogs。
+数据未改：data/processed。旧版定位和恢复说明：docs/LIGHT_RESTORE.md。原始数据说明：docs/DATA_AUDIT_20261201.md。测试报告：TEST_REPORT.md。截图与导出：exports/light-atlas。网站review/提供比较、截图和海报下载。
 
-参考研究与五项设计比较：docs/NOCTURNE_DESIGN_REVIEW.md。测试：TEST_REPORT.md。三方案、四模式截图及SVG/PNG/PDF输出：exports/nocturne-atlas。网页review/提供完整设计比较与下载。
+检查：npm test、npm run test:ui、npm run test:pages。浏览器测试请先运行`npm run dev -- --port 5180`，再执行python scripts/test-symbol-atlas.py及scripts/test-rail-layout.py。前者可用TEST_URL指定其他服务。
 
-原始CSV、JSON、GeoJSON未修改，累计登记包含死亡个体，医院是2024年3月报告汇总，均非实时数据。官方来源与PDF复核见docs/DATA_AUDIT_20261201.md。
-
-GitHub Pages：.github/workflows/deploy-pages.yml推送main后自动测试、构建和发布。资源采用相对路径，兼容/seoul-pet-care-city/。字体本地保存，保留SIL许可。参考艺术作品不作为网站图像素材或统计图使用。
+生成离线文件：npm run build:standalone。GitHub Pages工作流位于.github/workflows/deploy-pages.yml，资源支持/seoul-pet-care-city/子路径。字体本地保存并保留SIL许可。

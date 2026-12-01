@@ -1,8 +1,8 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-R=Path(__file__).resolve().parents[1];out=R/'exports/nocturne-atlas'
+R=Path(__file__).resolve().parents[1];out=R/'exports/light-atlas'
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);pg=b.new_page(viewport={'width':1920,'height':1080},accept_downloads=True);pg.goto('http://127.0.0.1:5179/',wait_until='networkidle')
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);pg=b.new_page(viewport={'width':1920,'height':1080},accept_downloads=True);pg.goto('http://127.0.0.1:5180/',wait_until='networkidle')
  for shape,suffix in [('square',''),('a2','-a2'),('wide','-wide')]:
   pg.get_by_label('포스터 판형',exact=True).select_option(shape)
   for kind in ['SVG','PNG']:
