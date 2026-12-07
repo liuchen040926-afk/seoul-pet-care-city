@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "check": "default is original flat combined SVG",
+      "pass": true
+    },
+    {
+      "check": "75 original data marks retained",
+      "pass": true
+    },
+    {
+      "check": "3D data sculpture removed",
+      "pass": true
+    },
+    {
+      "check": "existing geographic city map retained",
+      "pass": true
+    },
+    {
+      "check": "single dogs 25 flat marks",
+      "pass": true
+    },
+    {
+      "check": "hospital bars have square ends",
+      "pass": true
+    },
+    {
+      "check": "single metric panel only",
+      "pass": true
+    },
+    {
+      "check": "single ratio 25 nodes",
+      "pass": true
+    },
+    {
+      "check": "back restores previous data mode",
+      "pass": true
+    },
+    {
+      "check": "search updates selection",
+      "pass": true
+    },
+    {
+      "check": "no JavaScript errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

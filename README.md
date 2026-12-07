@@ -1,3 +1,17 @@
+# SEOUL PET CARE CITY — 二维统计图＋城市地图
+
+当前默认版本按最新要求恢复：紫色登记犬柱形、蓝色医院柱形、青绿色比例折线；保留原来的真实城市地图、汉江、道路与地图操作。外围统计图不再使用三维胶囊或数据球体。
+
+运行：`npm install` 后执行 `npm run dev`。构建：`npm run build`，输出 `dist`。需要 Node.js24。当前只完成本地修改，没有公开覆盖旧站。
+
+默认 `/` 为恢复版；`?experience=fingerprint` 保留城市指纹实验；`?experience=sphere` 保留旧三维实验；`?experience=atlas&map=2d` 为纯二维备用地图。25区统计和来源没有更改。
+
+恢复版截图和测试：`exports/restored-2d/`。测试脚本 `scripts/test-restored-2d.py` 默认连接 `localhost:5195`。地图仍使用现有WebGL渲染，外围统计全部由SVG绘制；不能把地图的3D按钮误解为统计图仍为3D。
+
+下方保留前版设计过程说明作档案，默认入口以本段说明为准。
+
+---
+
 # SEOUL PET CARE CITY — CITY DATA FINGERPRINT
 
 本版是暖白、纯平面SVG城市数据指纹。保留25区真实统计、地图、四模式、搜索、选择、比较、排序、返回、CSV/JSON及SVG/PNG导出。没有三维透视。

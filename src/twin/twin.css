@@ -7,3 +7,20 @@
 @media(max-width:600px){.twin-expanded .twin-stat-key{bottom:110px;right:10px;width:170px;font-size:10px}}
 .twin-focus-label{position:absolute;top:8px;left:9px;color:#13213B;font-size:12px;font-weight:600;background:#F8F8F5E8;padding:5px 8px;pointer-events:none}.twin-expanded .twin-focus-label{top:60px;left:13px;font-size:20px;font-weight:500;letter-spacing:-.04em}
 @media(max-height:950px) and (min-width:1101px){.twin-slot:not(.twin-expanded) .twin-stat-key{bottom:-42px;font-size:9px;gap:3px;padding:2px}}
+
+/* Restore the original flat statistics; keep only the city map renderer. */
+.restored-2d .chart-viewport{height:calc(100% - 46px)}
+.restored-2d .chart-scale{height:100%;display:flex;align-items:center;justify-content:center}
+.restored-2d .chart-viewport #exhibition-chart{height:100%;width:100%;object-fit:contain}
+.restored-2d .zoom-controls{display:flex}
+.restored-2d .twin-slot:not(.twin-expanded):has(.twin-canvas){border:0;box-shadow:none;background:#F8F8F5}
+.restored-2d .twin-slot:not(.twin-expanded) .twin-mode-bar{top:auto;bottom:-24px;font-size:9px}
+.restored-2d .twin-slot:not(.twin-expanded) .twin-credit{bottom:-42px;font-size:7px;background:#F8F8F5}
+.restored-2d .twin-slot:not(.twin-expanded) .twin-credit>span{display:none}
+.restored-2d .twin-slot:not(.twin-expanded) .twin-stat-key{display:none}
+.restored-tools{position:absolute;bottom:25px;left:25%;right:25%;display:flex;justify-content:center;gap:22px;z-index:4;font-size:11px}
+.restored-tools button{background:#F8F8F5;border-bottom:1px solid #DCE2EA;padding:5px}
+.restored-2d .twin-connector{display:none}
+.restored-2d .twin-slot:not(.twin-expanded):has(.twin-canvas){background:transparent}
+.restored-2d .twin-slot:not(.twin-expanded) .twin-mode-bar{bottom:0;left:17%;right:17%;font-size:9px;background:#F8F8F5E8}
+.restored-2d .twin-slot:not(.twin-expanded) .twin-credit{display:none}
