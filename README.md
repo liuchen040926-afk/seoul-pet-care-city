@@ -31,7 +31,7 @@ npm run dev
 
 ## SEOUL PET CARE SPHERE 本地审阅版
 
-此目录是独立的新设计版本，尚未对外发布。现有GitHub Pages没有覆盖。
+此目录是独立的三维数据装置版本。2026-12-08按用户提供网页链接的要求，发布B方案到现有GitHub Pages；实际部署结果以GitHub Actions为准。
 
 运行：`npm install`，然后 `npm run dev -- --port 5193`。本机浏览器打开 `http://localhost:5193/`。此localhost地址只在运行项目的同一台电脑可用，不是已发布网址。
 
