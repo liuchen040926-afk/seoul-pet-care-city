@@ -1,0 +1,11 @@
+{
+  "draw_calls": "148",
+  "triangles": "398913",
+  "canvas": {
+    "x": 211.1875,
+    "y": 74,
+    "width": 1478.90625,
+    "height": 926
+  },
+  "environment": "Chromium software WebGL2; no claim about all real laptop GPUs"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "concept": "A",
+    "page_errors": [],
+    "viewport": "1920x1080",
+    "canvas_ready": true
+  },
+  {
+    "concept": "B",
+    "page_errors": [],
+    "viewport": "1920x1080",
+    "canvas_ready": true
+  },
+  {
+    "concept": "C",
+    "page_errors": [],
+    "viewport": "1920x1080",
+    "canvas_ready": true
+  }
+]

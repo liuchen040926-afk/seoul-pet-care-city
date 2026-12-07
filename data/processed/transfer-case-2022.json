@@ -1,0 +1,186 @@
+{
+  "title": "2022년 서울 반려동물 등록",
+  "reference_date": "2022-12-31",
+  "scope": "사망 제외 원자료의 등록 개체 수; 2024 병원 통계와 혼합하지 않음",
+  "source": "https://www.data.go.kr/data/15125454/fileData.do",
+  "dataset": "농림축산식품부 농림축산검역본부_행정구역별 반려동물등록 개체 수 현황_20221231",
+  "raw_file": "data/raw/registered-dogs-20221231.csv",
+  "sha256": "3be6e9e39304568446b8cde7c6753477df2cecfdd91b30e08c8b0836d4cfd862",
+  "records": [
+    {
+      "district_code": "11680",
+      "district_name_ko": "강남구",
+      "dogs_2022": 34402,
+      "cats_2022": 441,
+      "cats_per_1000_dogs": 12.819022149875007
+    },
+    {
+      "district_code": "11740",
+      "district_name_ko": "강동구",
+      "dogs_2022": 25292,
+      "cats_2022": 223,
+      "cats_per_1000_dogs": 8.81701723865254
+    },
+    {
+      "district_code": "11305",
+      "district_name_ko": "강북구",
+      "dogs_2022": 18444,
+      "cats_2022": 141,
+      "cats_per_1000_dogs": 7.644762524398178
+    },
+    {
+      "district_code": "11500",
+      "district_name_ko": "강서구",
+      "dogs_2022": 33280,
+      "cats_2022": 356,
+      "cats_per_1000_dogs": 10.697115384615385
+    },
+    {
+      "district_code": "11620",
+      "district_name_ko": "관악구",
+      "dogs_2022": 26027,
+      "cats_2022": 381,
+      "cats_per_1000_dogs": 14.638644484573712
+    },
+    {
+      "district_code": "11215",
+      "district_name_ko": "광진구",
+      "dogs_2022": 19926,
+      "cats_2022": 346,
+      "cats_per_1000_dogs": 17.36424771655124
+    },
+    {
+      "district_code": "11530",
+      "district_name_ko": "구로구",
+      "dogs_2022": 19179,
+      "cats_2022": 233,
+      "cats_per_1000_dogs": 12.148704312007926
+    },
+    {
+      "district_code": "11545",
+      "district_name_ko": "금천구",
+      "dogs_2022": 12791,
+      "cats_2022": 134,
+      "cats_per_1000_dogs": 10.476116019075913
+    },
+    {
+      "district_code": "11350",
+      "district_name_ko": "노원구",
+      "dogs_2022": 26942,
+      "cats_2022": 196,
+      "cats_per_1000_dogs": 7.274886793853463
+    },
+    {
+      "district_code": "11320",
+      "district_name_ko": "도봉구",
+      "dogs_2022": 19726,
+      "cats_2022": 147,
+      "cats_per_1000_dogs": 7.452093683463449
+    },
+    {
+      "district_code": "11230",
+      "district_name_ko": "동대문구",
+      "dogs_2022": 18747,
+      "cats_2022": 327,
+      "cats_per_1000_dogs": 17.442790846535445
+    },
+    {
+      "district_code": "11590",
+      "district_name_ko": "동작구",
+      "dogs_2022": 18146,
+      "cats_2022": 363,
+      "cats_per_1000_dogs": 20.004408685109667
+    },
+    {
+      "district_code": "11440",
+      "district_name_ko": "마포구",
+      "dogs_2022": 22735,
+      "cats_2022": 706,
+      "cats_per_1000_dogs": 31.053441829777874
+    },
+    {
+      "district_code": "11410",
+      "district_name_ko": "서대문구",
+      "dogs_2022": 17414,
+      "cats_2022": 367,
+      "cats_per_1000_dogs": 21.074997128746986
+    },
+    {
+      "district_code": "11650",
+      "district_name_ko": "서초구",
+      "dogs_2022": 23515,
+      "cats_2022": 271,
+      "cats_per_1000_dogs": 11.52455879226026
+    },
+    {
+      "district_code": "11200",
+      "district_name_ko": "성동구",
+      "dogs_2022": 16634,
+      "cats_2022": 255,
+      "cats_per_1000_dogs": 15.33004689190814
+    },
+    {
+      "district_code": "11290",
+      "district_name_ko": "성북구",
+      "dogs_2022": 23921,
+      "cats_2022": 279,
+      "cats_per_1000_dogs": 11.663391998662263
+    },
+    {
+      "district_code": "11710",
+      "district_name_ko": "송파구",
+      "dogs_2022": 33396,
+      "cats_2022": 310,
+      "cats_per_1000_dogs": 9.282548808240508
+    },
+    {
+      "district_code": "11470",
+      "district_name_ko": "양천구",
+      "dogs_2022": 23533,
+      "cats_2022": 237,
+      "cats_per_1000_dogs": 10.070964177962862
+    },
+    {
+      "district_code": "11560",
+      "district_name_ko": "영등포구",
+      "dogs_2022": 18695,
+      "cats_2022": 302,
+      "cats_per_1000_dogs": 16.15405188553089
+    },
+    {
+      "district_code": "11170",
+      "district_name_ko": "용산구",
+      "dogs_2022": 17366,
+      "cats_2022": 394,
+      "cats_per_1000_dogs": 22.688011056086605
+    },
+    {
+      "district_code": "11380",
+      "district_name_ko": "은평구",
+      "dogs_2022": 27690,
+      "cats_2022": 315,
+      "cats_per_1000_dogs": 11.375947995666305
+    },
+    {
+      "district_code": "11110",
+      "district_name_ko": "종로구",
+      "dogs_2022": 9386,
+      "cats_2022": 191,
+      "cats_per_1000_dogs": 20.34945663754528
+    },
+    {
+      "district_code": "11140",
+      "district_name_ko": "중구",
+      "dogs_2022": 7841,
+      "cats_2022": 201,
+      "cats_per_1000_dogs": 25.63448539727076
+    },
+    {
+      "district_code": "11260",
+      "district_name_ko": "중랑구",
+      "dogs_2022": 22856,
+      "cats_2022": 162,
+      "cats_per_1000_dogs": 7.087854392719636
+    }
+  ]
+}

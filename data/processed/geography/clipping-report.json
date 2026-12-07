@@ -1,0 +1,14 @@
+{
+  "boundary_source": "OSM 25 district union",
+  "context_before": 16144,
+  "context_after": 15922,
+  "terrain_triangles": 51200,
+  "inside_triangles": 23747,
+  "rectangular_base": false,
+  "map_projection": "unchanged",
+  "map_deformation": false,
+  "coast_edge_note": "Terrain triangles intersected with exact vector boundary; boundary edge elevations interpolated from original DEM.",
+  "exact_vector_terrain_clip": true,
+  "mesh_vertices": 17312,
+  "mesh_triangles": 29177
+}

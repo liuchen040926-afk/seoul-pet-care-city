@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Actual Three.js instance matrices match all 75 source encodings on three independent scales.",
+    "Orthographic front view exposes all 25 readable district labels.",
+    "Each independent metric hides the other 50 3D instances and their values/legends.",
+    "Real 3D ray picking selects geographic/diagram records and updates right rail.",
+    "Dragging changes camera; optional auto-rotation stops immediately on pointer interaction.",
+    "Immersive/fullscreen enters and exits with metric controls and current values retained.",
+    "Undo restores the 3D experience after 2D fallback.",
+    "Sort, Korean search, two-district comparison and all four downloads work.",
+    "Desktop and mobile layout checked without page horizontal overflow.",
+    "Same renderer runs a separately dated official 2022 dog/cat registration dataset with independent labels/scales."
+  ],
+  "page_errors": []
+}

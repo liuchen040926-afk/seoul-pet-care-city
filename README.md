@@ -28,3 +28,17 @@ npm run dev
 本地运行仍为 `npm install`、`npm run dev`；发布仍使用现有 GitHub Pages 工作流。
 
 地理数据检查：`node scripts/validate-geography.mjs`。Three.js为动态加载；整市先加载实际建筑轮廓的LOD，选择一个区后加载其本地详细文件。无显卡或WebGL失败时，点击 `2D 지도 사용` 使用备用地图。原始PBF保存在工作环境 `/workspace/seoul-geography-research/south-korea-20261207.osm.pbf`，不复制进网页发布文件；其SHA-256在manifest中，重取脚本为 `scripts/download-geography-pbf.py`。二次加工脚本需Python的osmium和shapely。
+
+## SEOUL PET CARE SPHERE 本地审阅版
+
+此目录是独立的新设计版本，尚未对外发布。现有GitHub Pages没有覆盖。
+
+运行：`npm install`，然后 `npm run dev -- --port 5193`。本机浏览器打开 `http://localhost:5193/`。此localhost地址只在运行项目的同一台电脑可用，不是已发布网址。
+
+- `/`：最终B方案；`?prototype=A` / `?prototype=C`：其他两个实际原型。
+- `?case=registration-2022`：独立2022登记犬/登记猫真实数据验证案例。
+- `?experience=atlas&map=2d`：原二维统计图及原地图工具。
+- `npm run build`：生成发布文件dist；`npm test`、`npm run test:ui`、`npm run test:pages`执行检查。
+- 设计规则：SPHERE_DESIGN_RULES.md；发展过程与AI协作：SPHERE_DESIGN_PROCESS.md；截图、测试和渲染记录：exports/sphere/。
+
+PNG按钮在3D模式保存真实渲染海报，SVG保留二维矢量统计图。低性能设备可选低性能模式或2D备用。模型保持地理比例，缺失建筑高度不估算；高精度实测数字孪生仍未实现。

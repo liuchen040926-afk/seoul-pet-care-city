@@ -3,12 +3,12 @@ import * as d3 from 'd3';
 import {fmt} from '../model.mjs';
 import {ClassicChart} from './ClassicChart.jsx';
 export const polar=(r,a,cx=0,cy=0)=>[cx+Math.sin(a)*r,cy-Math.cos(a)*r];
-const DOG='#8064C9',VET='#4298CC',RATIO='#299E9A',INK='#13213B',GRID='#DCE2EA';
+const DOG='#8D7BB5',VET='#729AB6',RATIO='#679C91',INK='#13213B',GRID='#DCE2EA';
 export function ModeChart({rows,geo,metric,selected,hovered,onSelect,onHover,concept='atlas',cityValue}){
  if(metric.key==='combined'&&concept==='atlas')return <ClassicChart rows={rows} geo={geo} selected={selected} hovered={hovered} onSelect={onSelect} onHover={onHover} cityValue={cityValue}/>;
  const key=metric.key,combined=key==='combined',active=hovered||selected,folio=combined&&concept==='folio',spiral=combined&&concept==='spiral',cx=folio?-300:0;
  const mapKey=combined?'hospitals_per_1000_dogs':key,max=d3.max(rows,r=>r[mapKey]);
- const end=mapKey==='registered_dogs'?'#8064C9':mapKey==='veterinary_hospitals'?'#4298CC':'#299E9A';
+ const end=mapKey==='registered_dogs'?'#8D7BB5':mapKey==='veterinary_hospitals'?'#729AB6':'#679C91';
  const fill=d3.scaleLinear().domain([0,max]).range(['#EEF1F3',end]).interpolate(d3.interpolateLab);
  const luminance=c=>{const a=[c.r,c.g,c.b].map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4});return .2126*a[0]+.7152*a[1]+.0722*a[2]};
  const labelFill=v=>{const l=luminance(d3.rgb(fill(v))),dark=luminance(d3.rgb('#13213B')),light=luminance(d3.rgb('#F8F8F5'));return (l+.05)/(dark+.05)>(light+.05)/(l+.05)?'#13213B':'#F8F8F5'};
@@ -34,7 +34,7 @@ export function ModeChart({rows,geo,metric,selected,hovered,onSelect,onHover,con
  {combined&&<g className="area-scale-key" fill="none" stroke={DOG} strokeWidth="1.3"><circle cx="-470" cy="-310" r={keyRadius}/><text x="-470" y={-310+keyRadius+21} textAnchor="middle" fill={INK} stroke="none" fontSize="11">40,000마리</text><text x="-470" y={-310-keyRadius-14} textAnchor="middle" fill="#637086" stroke="none" fontSize="10">면적 기준</text></g>}
  {(combined||key==='veterinary_hospitals')&&<g className="length-scale-key"><rect x="-500" y="418" width={keyLength} height={combined?10:13} rx={combined?5:6.5} fill={VET}/><text x="-500" y="450" fill={INK} fontSize="11">100개소 · 길이 기준</text></g>}
  {Map()}
- {(combined||key==='hospitals_per_1000_dogs')&&<text x={cx} y="226" textAnchor="middle" fontSize="11" fill="#299E9A">서울 전체 {fmt(cityValue,'hospitals_per_1000_dogs')} · 기준 초과 ● / 기준 미만 ○</text>}
+ {(combined||key==='hospitals_per_1000_dogs')&&<text x={cx} y="226" textAnchor="middle" fontSize="11" fill="#679C91">서울 전체 {fmt(cityValue,'hospitals_per_1000_dogs')} · 기준 초과 ● / 기준 미만 ○</text>}
  {key==='registered_dogs'&&<g fill={DOG}>{[0,20000,40000].map(v=><text key={v} x="-30" y={-(240+190*v/40000)-5} textAnchor="end" fontSize="11">{v.toLocaleString('ko')}마리</text>)}</g>}
  {key==='veterinary_hospitals'&&<g>{[0,50,100].map(v=><text key={v} x="-10" y={-(240+190*v/100)-5} textAnchor="end" fontSize="11">{v}개소</text>)}</g>}
  </svg>;
