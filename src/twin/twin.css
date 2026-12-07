@@ -6,3 +6,4 @@
 .twin-stat-key{position:absolute;left:14%;right:14%;bottom:-57px;display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none;color:#637086;background:#F8F8F5;font-size:10px;line-height:1.2;padding:3px}.twin-stat-key i{width:70%;height:4px;opacity:.6}.twin-stat-key small{font-size:9px}.twin-expanded .twin-stat-key{left:auto;right:85px;bottom:12px;width:230px;font-size:11px;padding:8px}
 @media(max-width:600px){.twin-expanded .twin-stat-key{bottom:110px;right:10px;width:170px;font-size:10px}}
 .twin-focus-label{position:absolute;top:8px;left:9px;color:#13213B;font-size:12px;font-weight:600;background:#F8F8F5E8;padding:5px 8px;pointer-events:none}.twin-expanded .twin-focus-label{top:60px;left:13px;font-size:20px;font-weight:500;letter-spacing:-.04em}
+@media(max-height:950px) and (min-width:1101px){.twin-slot:not(.twin-expanded) .twin-stat-key{bottom:-42px;font-size:9px;gap:3px;padding:2px}}

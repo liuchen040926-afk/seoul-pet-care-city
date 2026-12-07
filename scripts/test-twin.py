@@ -6,6 +6,13 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader'])
  page=b.new_page(viewport={'width':1920,'height':1080});page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto('http://localhost:5191/');page.wait_for_selector('.twin-canvas[data-ready="true"]',timeout=120000);page.evaluate('document.fonts.ready');page.wait_for_timeout(1600)
+ # The first camera action starts from mapView=null; undo must restore the home view.
+ initial=json.loads(page.locator('.twin-canvas canvas').get_attribute('data-camera'))
+ page.get_by_role('button',name='위에서',exact=True).click();page.wait_for_timeout(1000)
+ page.get_by_role('button',name='이전 작업으로',exact=True).click();page.wait_for_timeout(1100)
+ restored=json.loads(page.locator('.twin-canvas canvas').get_attribute('data-camera'))
+ assert max(abs(a-b) for a,b in zip(initial,restored))<.5,(initial,restored)
+ checks.append('First camera operation undo restores the default physical camera position.')
  assert page.locator('[data-mark]').count()==75;assert page.locator('.twin-canvas canvas').count()==1
  page.screenshot(path=str(out/'desktop-art.png'))
  page.get_by_role('button',name='지도 크게',exact=True).click();page.wait_for_timeout(1600);page.screenshot(path=str(out/'expanded-art.png'))
@@ -26,7 +33,7 @@ with sync_playwright() as p:
  # Chart-to-map selection through accessible picker, leaving the pointer outside the scene.
  picker=page.locator('.district-picker');picker.select_option('11680');page.wait_for_timeout(1800);assert page.locator('[data-group="11680"]').get_attribute('data-focus')=='true'
  page.get_by_role('button',name='지도 크게',exact=True).click();page.wait_for_timeout(400)
- page.get_by_role('button',name='© OSM',exact=False).click();page.wait_for_timeout(300);assert page.get_by_role('dialog').is_visible();assert '실측' in page.get_by_role('dialog').inner_text();page.get_by_role('button',name='닫기',exact=False).click()
+ page.get_by_role('button',name='© OpenStreetMap',exact=False).click();page.wait_for_timeout(300);assert page.get_by_role('dialog').is_visible();assert '실측' in page.get_by_role('dialog').inner_text();page.get_by_role('button',name='닫기',exact=False).click()
  checks.append('Chart/picker selection links back to 3D; attribution dialog stays visible; Escape closes expanded map.')
  for mode in ['registered_dogs','veterinary_hospitals','hospitals_per_1000_dogs']:
   page.locator('[data-mode-button="'+mode+'"]').click();page.wait_for_timeout(600);assert page.locator('[data-summary-metric]').count()==1
