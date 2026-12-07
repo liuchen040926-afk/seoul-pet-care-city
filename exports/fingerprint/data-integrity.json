@@ -1,0 +1,22 @@
+[
+  {
+    "file": "data/processed/seoul_pet_care.json",
+    "unchanged_from_backup_commit": true,
+    "sha256": "edf1ae5b7070cdc73b2e885f343825eab833b6e21ebb580fdd5b6adc15f2cc6f"
+  },
+  {
+    "file": "data/processed/seoul_pet_care.csv",
+    "unchanged_from_backup_commit": true,
+    "sha256": "2c1332dc8c860ea4a76157402d0766ee39fedf8571d7734f76ff3553f0aa21f1"
+  },
+  {
+    "file": "data/processed/seoul_districts.geojson",
+    "unchanged_from_backup_commit": true,
+    "sha256": "4213f456bf76a9ddd2cd731bf13f4776ae83e396e7f6104375ea27921b7e6c17"
+  },
+  {
+    "file": "data/processed/geography/districts.geojson",
+    "unchanged_from_backup_commit": true,
+    "sha256": "d47c233efc571314103031dd8196e84236994b81f0385f2ae6d9a051a362c4dc"
+  }
+]

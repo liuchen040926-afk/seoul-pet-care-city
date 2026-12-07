@@ -1,0 +1,50 @@
+[
+  {
+    "check": "search selects district",
+    "pass": true
+  },
+  {
+    "check": "undo restores search dialog",
+    "pass": true
+  },
+  {
+    "check": "comparison changes both districts",
+    "pass": true
+  },
+  {
+    "check": "all units survive sorting",
+    "pass": true
+  },
+  {
+    "check": "name sorting applied",
+    "pass": true
+  },
+  {
+    "check": "undo restores geographic sort",
+    "pass": true
+  },
+  {
+    "check": "table has 25 data rows",
+    "pass": true
+  },
+  {
+    "check": "table filters district",
+    "pass": true
+  },
+  {
+    "check": "fullscreen exhibition expands",
+    "pass": true
+  },
+  {
+    "check": "flat map provenance replaces old 3D copy",
+    "pass": true
+  },
+  {
+    "check": "1440 layout has no page overflow",
+    "pass": true
+  },
+  {
+    "check": "two finger pinch zooms actual SVG",
+    "pass": true
+  }
+]

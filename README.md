@@ -1,44 +1,47 @@
-# SEOUL PET CARE CITY — Light Atlas 8.0
+# SEOUL PET CARE CITY — CITY DATA FINGERPRINT
 
-按用户截图恢复暖白、英文衬线标题、紫蓝青配色，保留最新四模式与全部功能。旧版截图对应Git提交9bca8f5；本次是视觉恢复，不改变真实数据和统计尺度。
+本版是暖白、纯平面SVG城市数据指纹。保留25区真实统计、地图、四模式、搜索、选择、比较、排序、返回、CSV/JSON及SVG/PNG导出。没有三维透视。
 
-Node.js24下运行：
+## 本地运行
+
+安装 Node.js 24.15–24.x 后，在项目文件夹打开终端：
 
 ```bash
 npm install
 npm run dev
 ```
 
-打开终端中的本地地址。构建`npm run build`，发布目录dist，无需API密钥、数据库或登录。离线完整文件：exports/SEOUL_PET_CARE_CITY_REDESIGN.html。
+打开终端显示的 localhost 地址。构建：`npm run build`；生成的 `dist` 是可发布文件。不要双击 index.html，需要本地服务器。
 
-四模式为综合、登记犬、动物医院、每千犬医院。综合图按截图恢复双层径向柱形＋青色比率折线；两柱层独立刻度，线表示地区差异。三个独立模式保留准确面积比例圆、长度比例胶囊和比率位置节点。三构图参数：?concept=atlas（默认）、?concept=spiral、?concept=folio。
+- 默认 `/`：最终方案 A。
+- `?design=B`：花瓣方案。
+- `?design=C`：年轮方案。
+- `?case=registration-2022`：另一组真实资料验证。
+- `?experience=atlas&map=2d`：保留的旧二维版。
+- `?experience=sphere`：保留的旧三维实验。
 
-数据未改：data/processed。旧版定位和恢复说明：docs/LIGHT_RESTORE.md。原始数据说明：docs/DATA_AUDIT_20261201.md。测试报告：TEST_REPORT.md。截图与导出：exports/light-atlas。网站review/提供比较、截图和海报下载。
+拖动平面旋转，滚轮或双指缩放。选择区后显示连接线；再点同区或空白取消。北向、原视图、返回和全屏位于界面。手机先看总览，放大后精读。
 
-检查：npm test、npm run test:ui、npm run test:pages。浏览器测试请先运行`npm run dev -- --port 5180`，再执行python scripts/test-symbol-atlas.py及scripts/test-rail-layout.py。前者可用TEST_URL指定其他服务。
+## 文件与验证
 
-生成离线文件：npm run build:standalone。GitHub Pages工作流位于.github/workflows/deploy-pages.yml，资源支持/seoul-pet-care-city/子路径。字体本地保存并保留SIL许可。
+- 最终截图、三原型、四模式、高清海报：`exports/fingerprint/`。
+- 平面地图资料：`docs/fingerprint/MAP_SOURCES.md`。
+- 数学映射：`docs/fingerprint/DESIGN_RULES.md`。
+- 设计过程、失败方案与取舍：`docs/fingerprint/DESIGN_PROCESS.md`。
+- 测试：`docs/fingerprint/TEST_REPORT.md`。
+- 真实统计、原始报告、来源和验证：`data/`；没有改写统计数据。
+- 平面地图：`data/processed/geography/districts.geojson`，OSM贡献者资料；不是官方测绘认证。地理2026.12、统计2024.03。
 
-### 三维地图（2026-12-07）
+```bash
+npm test
+npm run test:ui
+npm run test:pages
+```
 
-中心增加基于真实 OSM 地理快照和 DEM 的 Three.js 三维地图；无需API密钥。`2D` 可随时返回原地图，`지리 / 모형` 切换地理色与白色沙盘材质，`크게 보기` 放大查看，`위에서 / 입체 / ↻ / ＋ / − / 전체` 操作视角，Esc退出大图。右上角返回键撤回状态与视角操作。
+浏览器检查需Python Playwright及Chromium；先 `npm run preview -- --port 5195`，然后 `python scripts/test-fingerprint.py`、`python scripts/test-fingerprint-controls.py`、`python scripts/capture-fingerprint-prototypes.py`。脚本默认本地Chromium路径 `/usr/bin/chromium`。
 
-建筑只在原数据存在明确height标签时立体显示，层数不换算高度；其余为平面轮廓。公开数据地图不能宣称为完整实测数字孪生。统计日期与地理日期不同。详见 `data/geography_sources.md`、`data/geography_sources.csv` 和 `data/processed/geography/manifest.json`。
+## GitHub Pages
 
-本地运行仍为 `npm install`、`npm run dev`；发布仍使用现有 GitHub Pages 工作流。
+现有 `.github/workflows/deploy-pages.yml` 从源码安装并构建。相对资源路径支持项目子目录。确认发布后再推送到正式仓库发布分支，在仓库 Settings → Pages 选择 GitHub Actions。不要把 node_modules、.env 或本地缓存上传。
 
-地理数据检查：`node scripts/validate-geography.mjs`。Three.js为动态加载；整市先加载实际建筑轮廓的LOD，选择一个区后加载其本地详细文件。无显卡或WebGL失败时，点击 `2D 지도 사용` 使用备用地图。原始PBF保存在工作环境 `/workspace/seoul-geography-research/south-korea-20261207.osm.pbf`，不复制进网页发布文件；其SHA-256在manifest中，重取脚本为 `scripts/download-geography-pbf.py`。二次加工脚本需Python的osmium和shapely。
-
-## SEOUL PET CARE SPHERE 本地审阅版
-
-此目录是独立的三维数据装置版本。2026-12-08按用户提供网页链接的要求，发布B方案到现有GitHub Pages；实际部署结果以GitHub Actions为准。
-
-运行：`npm install`，然后 `npm run dev -- --port 5193`。本机浏览器打开 `http://localhost:5193/`。此localhost地址只在运行项目的同一台电脑可用，不是已发布网址。
-
-- `/`：最终B方案；`?prototype=A` / `?prototype=C`：其他两个实际原型。
-- `?case=registration-2022`：独立2022登记犬/登记猫真实数据验证案例。
-- `?experience=atlas&map=2d`：原二维统计图及原地图工具。
-- `npm run build`：生成发布文件dist；`npm test`、`npm run test:ui`、`npm run test:pages`执行检查。
-- 设计规则：SPHERE_DESIGN_RULES.md；发展过程与AI协作：SPHERE_DESIGN_PROCESS.md；截图、测试和渲染记录：exports/sphere/。
-
-PNG按钮在3D模式保存真实渲染海报，SVG保留二维矢量统计图。低性能设备可选低性能模式或2D备用。模型保持地理比例，缺失建筑高度不估算；高精度实测数字孪生仍未实现。
+本轮没有公开发布或覆盖旧站。不要把旧站链接当作本版已上线的证明。无付费接口、登录、数据库或API密钥要求。

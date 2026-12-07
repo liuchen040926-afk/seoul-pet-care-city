@@ -1,0 +1,89 @@
+{
+  "checks": [
+    {
+      "check": "25 geographic units and 75 encoded marks",
+      "pass": true
+    },
+    {
+      "check": "real map 25 regions and loaded rivers",
+      "pass": true
+    },
+    {
+      "check": "no default connector",
+      "pass": true
+    },
+    {
+      "check": "selected district has exactly one connector",
+      "pass": true
+    },
+    {
+      "check": "map and outer unit share selected ID",
+      "pass": true
+    },
+    {
+      "check": "single dog mode has 25 dog-only marks",
+      "pass": true
+    },
+    {
+      "check": "single mode veterinary_hospitals",
+      "pass": true
+    },
+    {
+      "check": "single mode hospitals_per_1000_dogs",
+      "pass": true
+    },
+    {
+      "check": "drag changes planar bearing",
+      "pass": true
+    },
+    {
+      "check": "rotation stays a similarity without perspective",
+      "pass": true
+    },
+    {
+      "check": "district labels stay upright",
+      "pass": true
+    },
+    {
+      "check": "north reset works",
+      "pass": true
+    },
+    {
+      "check": "wheel zoom works",
+      "pass": true
+    },
+    {
+      "check": "view reset works",
+      "pass": true
+    },
+    {
+      "check": "CSV download works",
+      "pass": true
+    },
+    {
+      "check": "JSON download works",
+      "pass": true
+    },
+    {
+      "check": "self-contained vector poster downloaded",
+      "pass": true
+    },
+    {
+      "check": "high resolution PNG downloaded",
+      "pass": true
+    },
+    {
+      "check": "official 2022 transfer case renders 75 marks",
+      "pass": true
+    },
+    {
+      "check": "mobile has no horizontal page overflow",
+      "pass": true
+    },
+    {
+      "check": "no browser JavaScript errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}
