@@ -7,3 +7,4 @@
 @media(min-width:1101px){.sphere-canvas-wrap{inset:12px 0 44px}.sphere-canvas-hint{display:none}}
 .sphere-layout .notice{top:75px;bottom:auto;pointer-events:none;font-size:12px;padding:10px 18px}
 .sphere-detail-actions a{font-size:11px;text-decoration:none;border-bottom:1px solid #DCE2EA;padding-bottom:4px}
+.sphere-attribution{position:absolute;left:12px;bottom:4px;font-size:9px;line-height:1.5;color:#657184;background:#F8F8F5D9;z-index:2}.sphere-attribution a{text-decoration:none}.sphere-immersive .sphere-attribution{bottom:2px}@media(max-width:600px){.sphere-attribution{font-size:8px;left:12px;bottom:22px}}
