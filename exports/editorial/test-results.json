@@ -1,0 +1,9 @@
+{
+  "passed": [
+    "Hover updates side rail and distribution; pointer exit restores city; no map-obscuring tooltip.",
+    "Four modes render; independent modes expose only the active metric; comparison uses 2 maps and common linear scales.",
+    "CSV, JSON, SVG and PNG download successfully; guided navigation is undoable.",
+    "1920,1440,1280,768,390 layouts checked for document overflow; desktop rails remain above footer."
+  ],
+  "errors": []
+}
