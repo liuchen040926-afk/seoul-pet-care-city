@@ -1,0 +1,9 @@
+import fs from'node:fs';import assert from'node:assert/strict';
+const base='data/processed/geography/',load=n=>JSON.parse(fs.readFileSync(base+n)),manifest=load('manifest.json'),geo=load('districts.geojson'),dem=load('terrain.json'),rows=JSON.parse(fs.readFileSync('data/processed/seoul_pet_care.json')),codes=new Set(rows.map(r=>r.district_code));
+assert.equal(geo.features.length,25);assert.equal(new Set(geo.features.map(f=>f.properties.district_code)).size,25);for(const f of geo.features)assert(codes.has(f.properties.district_code));
+assert.equal(dem.elevations_m.length,dem.width*dem.height);assert.equal(dem.vertical_exaggeration,1);assert(dem.elevations_m.every(v=>Number.isFinite(v)&&v>-200&&v<2000));
+let total=0,heights=0;const ids=new Set(),overview=load('buildings-overview.json');
+for(const code of codes){const data=load(code+'.json'),local=new Set(data.map(f=>f.id));assert(overview[code].every(f=>local.has(f.id)));for(const f of data){assert(!ids.has(f.id),f.id);ids.add(f.id);assert(f.geometry.type==='Polygon'||f.geometry.type==='MultiPolygon');if(f.height_m!==null){assert(Number.isFinite(f.height_m)&&f.height_m>0&&f.height_m<=1000);assert(f.height_tag);assert.equal(f.height_source,'OSM height tag');heights++}else assert.equal(f.height_source,null);total++}}
+assert.equal(total,manifest.total_buildings);assert.equal(heights,manifest.height_tag_count);assert.equal(manifest.districts.length,25);
+const context=load('context.geojson');assert.equal(context.features.length,manifest.context_features);assert(context.features.some(f=>f.properties.kind==='water'));assert(context.features.some(f=>f.properties.kind==='road'));
+console.log(JSON.stringify({status:'PASS',districts:25,total_buildings:total,height_tagged:heights,missing_height_flat:total-heights,terrain_samples:dem.elevations_m.length,context:manifest.context_types,boundary_source:manifest.district_boundary_source},null,2));

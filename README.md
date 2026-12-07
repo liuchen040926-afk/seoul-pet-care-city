@@ -18,3 +18,13 @@ npm run dev
 检查：npm test、npm run test:ui、npm run test:pages。浏览器测试请先运行`npm run dev -- --port 5180`，再执行python scripts/test-symbol-atlas.py及scripts/test-rail-layout.py。前者可用TEST_URL指定其他服务。
 
 生成离线文件：npm run build:standalone。GitHub Pages工作流位于.github/workflows/deploy-pages.yml，资源支持/seoul-pet-care-city/子路径。字体本地保存并保留SIL许可。
+
+### 三维地图（2026-12-07）
+
+中心增加基于真实 OSM 地理快照和 DEM 的 Three.js 三维地图；无需API密钥。`2D` 可随时返回原地图，`지리 / 모형` 切换地理色与白色沙盘材质，`크게 보기` 放大查看，`위에서 / 입체 / ↻ / ＋ / − / 전체` 操作视角，Esc退出大图。右上角返回键撤回状态与视角操作。
+
+建筑只在原数据存在明确height标签时立体显示，层数不换算高度；其余为平面轮廓。公开数据地图不能宣称为完整实测数字孪生。统计日期与地理日期不同。详见 `data/geography_sources.md`、`data/geography_sources.csv` 和 `data/processed/geography/manifest.json`。
+
+本地运行仍为 `npm install`、`npm run dev`；发布仍使用现有 GitHub Pages 工作流。
+
+地理数据检查：`node scripts/validate-geography.mjs`。Three.js为动态加载；整市先加载实际建筑轮廓的LOD，选择一个区后加载其本地详细文件。无显卡或WebGL失败时，点击 `2D 지도 사용` 使用备用地图。原始PBF保存在工作环境 `/workspace/seoul-geography-research/south-korea-20261207.osm.pbf`，不复制进网页发布文件；其SHA-256在manifest中，重取脚本为 `scripts/download-geography-pbf.py`。二次加工脚本需Python的osmium和shapely。

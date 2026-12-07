@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Real WebGL2 canvas rendered; 3D ray picking updates linked chart and district statistics; art/geo/top/rotate/zoom controls operate.",
+    "Chart/picker selection links back to 3D; attribution dialog stays visible; Escape closes expanded map.",
+    "Three independent metrics remain independent; 2D fallback unmounts WebGL; undo restores 3D.",
+    "Desktop/mobile layout checked without document overflow."
+  ],
+  "page_errors": []
+}

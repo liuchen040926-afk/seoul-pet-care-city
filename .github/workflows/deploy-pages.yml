@@ -34,6 +34,7 @@ jobs:
       - name: Test calculations and existing interactions
         run: |
           npm run validate
+          npm run validate:geography
           npm test
           npm run test:ui
       - name: Build (also validates official data)

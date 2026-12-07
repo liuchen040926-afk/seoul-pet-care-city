@@ -6,7 +6,7 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox'])
  page=b.new_page(viewport={'width':1920,'height':1080},device_scale_factor=1)
  page.on('pageerror',lambda e:errors.append(str(e)))
- page.goto('http://localhost:5191/');page.evaluate('document.fonts.ready');page.wait_for_timeout(500)
+ page.goto('http://localhost:5191/?map=2d');page.evaluate('document.fonts.ready');page.wait_for_timeout(500)
  assert page.locator('[data-mark]').count()==75
  assert page.locator('.distribution line').count()==75
  page.screenshot(path=str(out/'desktop.png'),full_page=True)

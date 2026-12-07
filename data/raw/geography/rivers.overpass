@@ -1,0 +1,1 @@
+[out:json][timeout:100];way[waterway~"^(river|stream)$"](37.41,126.76,37.72,127.19);out tags geom;

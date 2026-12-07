@@ -1,0 +1,5 @@
+{
+  "forced_no_webgl": "PASS, fallback to original 2D remains interactive",
+  "external_runtime_requests": [],
+  "runtime_data": "Local snapshots only; no live map provider/key required"
+}

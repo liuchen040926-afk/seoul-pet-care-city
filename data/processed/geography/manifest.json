@@ -1,0 +1,231 @@
+{
+  "landmarks": [
+    {
+      "id": "way/270596342",
+      "name": "국회의사당",
+      "district_code": "11560",
+      "height_m": null,
+      "coordinates": [
+        126.91412314370564,
+        37.531866
+      ]
+    },
+    {
+      "id": "way/463384209",
+      "name": "63빌딩",
+      "district_code": "11560",
+      "height_m": 252.0,
+      "coordinates": [
+        126.940252,
+        37.5198495
+      ]
+    }
+  ],
+  "collected": "2026-12-07",
+  "snapshot": "OSM replication 2026-12-06T21:21:20Z; Geofabrik download 2026-12-07; not survey date",
+  "bbox": [
+    126.76,
+    37.41,
+    127.19,
+    37.72
+  ],
+  "crs": "EPSG:4326",
+  "osm_districts_found": 25,
+  "district_boundary_source": "OSM 2026-12-07",
+  "districts": [
+    {
+      "district_code": "11740",
+      "footprints": 3212,
+      "height_tag_count": 1231,
+      "levels_tag_count": 1455,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11710",
+      "footprints": 8950,
+      "height_tag_count": 2046,
+      "levels_tag_count": 3033,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11680",
+      "footprints": 18779,
+      "height_tag_count": 2019,
+      "levels_tag_count": 3407,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11650",
+      "footprints": 5756,
+      "height_tag_count": 1518,
+      "levels_tag_count": 1997,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11620",
+      "footprints": 6562,
+      "height_tag_count": 634,
+      "levels_tag_count": 1081,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11590",
+      "footprints": 7757,
+      "height_tag_count": 799,
+      "levels_tag_count": 1020,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11560",
+      "footprints": 3453,
+      "height_tag_count": 1812,
+      "levels_tag_count": 1924,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11545",
+      "footprints": 1515,
+      "height_tag_count": 534,
+      "levels_tag_count": 674,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11530",
+      "footprints": 4064,
+      "height_tag_count": 1019,
+      "levels_tag_count": 2214,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11500",
+      "footprints": 11742,
+      "height_tag_count": 1733,
+      "levels_tag_count": 2663,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11470",
+      "footprints": 3391,
+      "height_tag_count": 884,
+      "levels_tag_count": 1400,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11440",
+      "footprints": 15487,
+      "height_tag_count": 1742,
+      "levels_tag_count": 4635,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11410",
+      "footprints": 10046,
+      "height_tag_count": 1115,
+      "levels_tag_count": 1875,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11380",
+      "footprints": 9720,
+      "height_tag_count": 1084,
+      "levels_tag_count": 2824,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11350",
+      "footprints": 3624,
+      "height_tag_count": 976,
+      "levels_tag_count": 1769,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11320",
+      "footprints": 1650,
+      "height_tag_count": 553,
+      "levels_tag_count": 835,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11305",
+      "footprints": 1632,
+      "height_tag_count": 550,
+      "levels_tag_count": 738,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11290",
+      "footprints": 4862,
+      "height_tag_count": 990,
+      "levels_tag_count": 1243,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11260",
+      "footprints": 8010,
+      "height_tag_count": 628,
+      "levels_tag_count": 695,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11230",
+      "footprints": 6830,
+      "height_tag_count": 1118,
+      "levels_tag_count": 1409,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11215",
+      "footprints": 4867,
+      "height_tag_count": 422,
+      "levels_tag_count": 1294,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11200",
+      "footprints": 5293,
+      "height_tag_count": 1475,
+      "levels_tag_count": 993,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11170",
+      "footprints": 6394,
+      "height_tag_count": 980,
+      "levels_tag_count": 778,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11140",
+      "footprints": 5573,
+      "height_tag_count": 750,
+      "levels_tag_count": 999,
+      "overview_lod": 350
+    },
+    {
+      "district_code": "11110",
+      "footprints": 13034,
+      "height_tag_count": 755,
+      "levels_tag_count": 912,
+      "overview_lod": 350
+    }
+  ],
+  "total_buildings": 172203,
+  "height_tag_count": 27367,
+  "levels_tag_count": 41867,
+  "context_features": 16144,
+  "context_types": {
+    "road": 7578,
+    "bridge": 5047,
+    "water": 443,
+    "river": 357,
+    "park": 2719
+  },
+  "height_policy": "Only explicit parseable OSM height tags are extruded. Floors are not converted into height. Missing heights remain flat footprints. OSM height is contributor-reported, not independently surveyed.",
+  "raw_pbf_sha256": "ccdc203962a01c7e9147485c9bfb92df4570f4dbf7abafc447c5a0ab796c67fc",
+  "raw_pbf_bytes": 293633816,
+  "source_url": "https://download.geofabrik.de/asia/south-korea-latest.osm.pbf",
+  "license": "ODbL 1.0",
+  "dem": "AWS/Mapzen Terrarium; native tile at z10 ~120m/px at Seoul; no exaggeration",
+  "building_part_records": 1967,
+  "count_note": "total_buildings counts footprint records, including separately mapped building parts, not unique physical buildings"
+}

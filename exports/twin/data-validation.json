@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "districts": 25,
+  "total_buildings": 172203,
+  "height_tagged": 27367,
+  "missing_height_flat": 144836,
+  "terrain_samples": 25921,
+  "context": {
+    "road": 7578,
+    "bridge": 5047,
+    "water": 443,
+    "river": 357,
+    "park": 2719
+  },
+  "boundary_source": "OSM 2026-12-07"
+}

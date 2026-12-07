@@ -1,0 +1,51 @@
+{
+  "vworld": {
+    "url": "https://www.vworld.kr/",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  "ngii": {
+    "url": "https://www.ngii.go.kr/",
+    "status": 200,
+    "bytes": 77
+  },
+  "seoul": {
+    "url": "https://data.seoul.go.kr/",
+    "status": 200,
+    "bytes": 110544
+  },
+  "data_go": {
+    "url": "https://www.data.go.kr/",
+    "status": 200,
+    "bytes": 171597
+  },
+  "smap": {
+    "url": "https://smap.seoul.go.kr/",
+    "status": 200,
+    "bytes": 691559
+  },
+  "osm": {
+    "url": "https://www.openstreetmap.org/copyright",
+    "status": 200,
+    "bytes": 21375
+  },
+  "overture": {
+    "url": "https://docs.overturemaps.org/guides/buildings/",
+    "status": 200,
+    "bytes": 33349
+  },
+  "cesium": {
+    "url": "https://cesium.com/platform/cesiumjs/",
+    "status": 200,
+    "bytes": 693941
+  },
+  "google": {
+    "url": "https://developers.google.com/maps/documentation/tile/3d-tiles",
+    "status": 200,
+    "bytes": 197883
+  },
+  "dem": {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "status": 200,
+    "bytes": 14183
+  }
+}

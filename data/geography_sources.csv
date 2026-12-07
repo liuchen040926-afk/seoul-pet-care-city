@@ -1,0 +1,7 @@
+dataset,source_url,snapshot,collected,license,coverage,accuracy_and_limits,status
+OSM Seoul footprints/context,https://download.geofabrik.de/asia/south-korea-latest.osm.pbf,2026-12-06T21:21:20Z,2026-12-07,ODbL-1.0,25 Seoul districts; WGS84,Contributor mapping; not independently surveyed,"downloaded, local snapshot"
+DEM Terrarium z10,https://registry.opendata.aws/terrain-tiles/,tile production date not established,2026-12-07,USGS/global sources; attribution per joerd document,"126.76–127.19E,37.41–37.72N;6 tiles",~120m/px tile sampling; displayed grid ~200m+; vertical accuracy not validated,"downloaded, local PNG and decoded elevations"
+Official high-precision city 3D Tiles,not acquired,,2026-12-07,not established,not available,no guessed replacement,not acquired / not verified
+Satellite imagery,not acquired,,2026-12-07,not established,not available,no guessed replacement,not acquired / not verified
+Surveyed building heights for every structure,not acquired,,2026-12-07,not established,not available,no guessed replacement,not acquired / not verified
+Bridge deck/pier elevations,not acquired,,2026-12-07,not established,not available,no guessed replacement,not acquired / not verified
